@@ -24,13 +24,15 @@ Over the past year, I’ve focused on mastering the full JavaScript ecosystem �
 - Performance optimization and code refactoring for existing React or Node.js projects
 
 ## 🧠 Tech Stack
-- **Languages** 👉 JavaScript, TypeScript, HTML, CSS
-- **Frontend** 👉 React, Next.js, Sass & Scss, Tailwind Css, Motion, GSAP
+- **Languages** 👉 JavaScript, TypeScript, HTML5, CSS3, SQL
+- **Frontend** 👉 React.JS, Next.JS, SASS & SCSS, Tailwind CSS, Motion.dev, GSAP, ShadCN/UI
 - **Backend** 👉 Node.js, Express, GraphQL, REST APIs
-- **Database** 👉 PostgreSQL, MongoDB, Prisma, Mongoose
-- **Auth** 👉 Auth.js, JWT, Passport.js (Google OAuth)
-- **Other Tools** 👉 Zustand, Redux, Stripe, Vercel, Render, Git, Socket.IO
-- **Testing** 👉 Jest, React Testing Library
+- **Database & ORM** 👉 PostgreSQL, MongoDB, Prisma, Mongoose
+- **Auth** 👉 Auth.js, JWT, Passport.js
+- **State Management** 👉 Zustand, Redux
+- **Payments & Integrations** 👉 Stripe, Stripe Webhooks, AI API Integrations
+- **Other Tools** 👉 Vercel, Render, Git, GitHub, Socket.IO, Three.JS
+- **Testing** 👉 Jest, Vitest, React Testing Library
 - **AI Workflows** 👉 n8n
 
 ![Stack](./Stack.png)
